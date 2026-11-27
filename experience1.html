@@ -1,96 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Experience — Romeo T. Casta Jr.</title>
-<meta name="description" content="Work experience of Romeo T. Casta Jr., web developer and IT enthusiast.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Romeo Casta's IT internship experience at LGU Aguilar HRMO.">
+  <title>IT Intern — Romeo T. Casta Jr.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 </head>
-<body>
-
-<div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="scrollFill"></div></div>
-
-<header class="nav">
-  <a href="index.html" class="nav-mark">RC</a>
-  <nav>
-    <ul>
-      <li><a href="index.html#about">About</a></li>
-      <li><a href="index.html#skills">Skills</a></li>
-      <li><a href="index.html#projects">Projects</a></li>
-      <li><a href="index.html#experience">Experience</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
-      <li>
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
-          <svg class="icon-moon" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-          </svg>
-        </button>
-      </li>
-    </ul>
-  </nav>
-</header>
-
-<main>
-
-  <div class="exp-banner">
-    <img src="images/3.jpg" alt="Describe your photo here">
-  </div>
-
-  <div class="exp-header">
-    <a href="index.html#experience" class="exp-back">&larr; Back to home</a>
-    <h1>Experience</h1>
-    <p>A closer look at the roles and work behind the summary on the homepage.</p>
-  </div>
-
-  <section class="section" style="border-top: none;">
-    <div class="exp-list">
-
-      <article class="exp-entry">
-        <div class="exp-entry-top">
-          <h3>IT Intern</h3>
-          <span class="exp-entry-date">Feb 2026 - June 2026</span>
-        </div>
-        <p class="exp-entry-company"><!-- Company / client name --> LGU Aguilar HRMO</p>
-        <ul>
-          <li>I worked at LGU Aguilar as an IT intern, where I carried out the tasks assigned to me.</li>
-          <li>Managed administrative operations by organizing employee records and filing documents using Microsoft Office, while assisting clients with inquiries and providing basic computer troubleshooting.</li>
-          <li>My time at LGU Aguilar was both exciting and deeply fulfilling—surrounded by such a warm, supportive team, I was able to accomplish meaningful work every day while building friendships that made the hard work truly enjoyable.</li>
-          <!-- Add more bullet points describing your day-to-day work here -->
+<body class="home-page">
+  <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="scrollFill"></div></div>
+  <header class="site-header sticky top-0 z-50 border-b border-white/10 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-4 lg:px-10">
+      <a href="index.html" class="brand-mark" aria-label="Romeo Casta home">RC<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="flex flex-wrap items-center justify-end gap-x-5 gap-y-2 sm:gap-x-7">
+          <li><a class="nav-link" href="index.html#about">About</a></li>
+          <li><a class="nav-link" href="index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="index.html#projects">Projects</a></li>
+          <li><a class="nav-link" href="index.html#experience">Experience</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+          <li><button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
+            <svg class="icon-moon" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l-1.41 1.41M17.66 6.34l-1.41 1.41"/></svg>
+          </button></li>
         </ul>
-      </article>
-
-      <!--
-        To add another role, copy the block above and edit it:
-
-        <article class="exp-entry">
-          <div class="exp-entry-top">
-            <h3>Role Title</h3>
-            <span class="exp-entry-date">Month Year — Month Year</span>
-          </div>
-          <p class="exp-entry-company">Company Name</p>
-          <ul>
-            <li>What you did / achieved.</li>
-          </ul>
-        </article>
-      -->
-
+      </nav>
     </div>
-  </section>
+  </header>
 
-</main>
+  <main class="detail-main mx-auto max-w-6xl px-6 lg:px-10">
+    <a class="detail-back" href="index.html#experience">← Back to experience</a>
+    <section class="detail-hero grid items-center gap-8 py-12 sm:py-16 lg:grid-cols-[1fr_0.85fr]">
+      <div class="animate-[fade-up_700ms_ease-out_both]">
+        <p class="eyebrow">INFORMATION TECHNOLOGY <span class="eyebrow-divider">/</span> INTERNSHIP</p>
+        <h1 class="detail-title">IT<br><span>Intern.</span></h1>
+        <p class="detail-lead">Supporting the LGU Aguilar HRMO team with records, administrative tasks, client inquiries, and basic computer troubleshooting.</p>
+        <div class="detail-tags"><span>LGU Aguilar HRMO</span><span>Feb – Jun 2026</span></div>
+      </div>
+      <figure class="detail-photo animate-[fade-up_900ms_ease-out_150ms_both]">
+        <img src="images/3.jpg" alt="A group gathered for a workplace celebration" fetchpriority="high">
+        <figcaption>A supportive team made the work meaningful.</figcaption>
+      </figure>
+    </section>
 
-<footer class="footer">
-  <p>Romeo T. Casta Jr. — built with HTML, CSS &amp; JS.</p>
-</footer>
+    <section class="detail-body grid gap-8 border-t py-12 sm:py-16 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
+      <div>
+        <p class="eyebrow">WHAT I DID</p>
+        <h2 class="detail-heading">Practical support.<br>Real experience.</h2>
+        <p class="detail-date">February 2026 – June 2026</p>
+      </div>
+      <div class="detail-prose">
+        <p>As an IT intern at LGU Aguilar HRMO, I supported administrative operations and helped with day-to-day office needs.</p>
+        <ul>
+          <li>Organized employee records and filed documents using Microsoft Office.</li>
+          <li>Assisted clients with inquiries and provided basic computer troubleshooting.</li>
+          <li>Worked with a supportive team and contributed to meaningful daily tasks.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="detail-next mb-16 flex flex-wrap items-center justify-between gap-5 p-6 sm:p-8">
+      <div><p class="eyebrow">MORE EXPERIENCE</p><h2>SPES Associate · McDonald’s</h2></div>
+      <a class="button-primary" href="experience.html">Read about SPES <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
 
-<script src="js/script.js"></script>
+  <footer class="site-footer">
+    <div class="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-7 sm:flex-row sm:items-center sm:justify-between lg:px-10">
+      <a href="index.html" class="brand-mark">RC<span>.</span></a>
+      <p>Built with curiosity, HTML, CSS, JavaScript &amp; Tailwind CSS.</p>
+      <a href="index.html#top" class="back-to-top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
